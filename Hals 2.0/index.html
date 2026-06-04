@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hals Sealing | Syracuse Driveway Sealing</title>
+  <meta name="description" content="Hals Sealing helps Syracuse homeowners protect and refresh asphalt driveways with clean prep, careful edging, and durable sealcoating. Serving Liverpool, Camillus, DeWitt, and all of Central New York.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#" onclick="showPage('home')">
+      <div class="brand-logo-wrap">
+        <img src="./IMG_20250509_183837-Photoroom.png" alt="Hals Sealing logo">
+      </div>
+      <span>Hals Sealing</span>
+    </a>
+    <nav class="nav" id="mainNav">
+      <a href="#" onclick="showPage('home')" data-page="home">Home</a>
+      <a href="#" onclick="showPage('services')" data-page="services">Services</a>
+      <a href="#" onclick="showPage('process')" data-page="process">How It Works</a>
+      <a href="#" onclick="showPage('coverage')" data-page="coverage">Coverage</a>
+      <a href="#" onclick="showPage('faq')" data-page="faq">FAQ</a>
+      <a href="#" onclick="showPage('quote')" data-page="quote" class="nav-cta">Free Quote</a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#" onclick="showPage('home');closeMobile()">Home</a>
+    <a href="#" onclick="showPage('services');closeMobile()">Services</a>
+    <a href="#" onclick="showPage('process');closeMobile()">How It Works</a>
+    <a href="#" onclick="showPage('coverage');closeMobile()">Coverage</a>
+    <a href="#" onclick="showPage('faq');closeMobile()">FAQ</a>
+    <a href="#" onclick="showPage('quote');closeMobile()" class="mobile-cta">Get a Free Quote</a>
+  </div>
+
+  <!-- ===== HOME PAGE ===== -->
+  <div class="page" id="page-home">
+
+    <section class="hero">
+      <div class="hero-bg">
+        <div class="asphalt-texture"></div>
+        <div class="hero-gradient"></div>
+      </div>
+      <div class="hero-inner container">
+        <div class="hero-copy">
+          <div class="badge">Syracuse, NY &amp; Central New York</div>
+          <h1>Your driveway<br><span class="accent-text">sealed right.</span></h1>
+          <p class="hero-sub">Hals Sealing protects asphalt from Central New York's brutal winters, road salt, and freeze-thaw cycles — before small cracks become expensive problems.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#" onclick="showPage('quote')">Get a Free Quote</a>
+            <a class="btn btn-ghost" href="#" onclick="showPage('services')">See Services</a>
+          </div>
+          <div class="hero-trust">
+            <div class="trust-item"><span class="trust-icon">✓</span> Local, owner-operated</div>
+            <div class="trust-item"><span class="trust-icon">✓</span> Free estimates</div>
+            <div class="trust-item"><span class="trust-icon">✓</span> Built for CNY weather</div>
+          </div>
+        </div>
+        <div class="hero-card-stack">
+          <div class="shield-card">
+            <img src="./IMG_20250509_183837-Photoroom.png" alt="Hals Sealing">
+            <div class="shield-label">Hals Sealing</div>
+            <div class="shield-sub">Syracuse's Driveway Specialist</div>
+          </div>
+          <div class="float-card fc-top">
+            <div class="fc-icon">❄️</div>
+            <div>
+              <strong>Winter-Proof</strong>
+              <p>Sealing before first frost saves thousands</p>
+            </div>
+          </div>
+          <div class="float-card fc-bottom">
+            <div class="fc-icon">📍</div>
+            <div>
+              <strong>Locally Based</strong>
+              <p>Serving Syracuse &amp; surrounding areas</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="strip">
+      <div class="strip-inner container">
+        <span>Residential Driveways</span>
+        <span class="strip-dot">◆</span>
+        <span>Sealcoating</span>
+        <span class="strip-dot">◆</span>
+        <span>Crack Repair</span>
+        <span class="strip-dot">◆</span>
+        <span>Edge Cleanup</span>
+        <span class="strip-dot">◆</span>
+        <span>Free Estimates</span>
+        <span class="strip-dot">◆</span>
+        <span>Syracuse &amp; CNY</span>
+      </div>
+    </section>
+
+    <section class="why section-pad">
+      <div class="container">
+        <div class="section-label">Why seal your driveway?</div>
+        <h2 class="section-h2">CNY winters are hard on asphalt.<br>Sealing is the smart protection.</h2>
+        <div class="why-grid">
+          <div class="why-card">
+            <div class="why-num">01</div>
+            <h3>Salt & Freeze Damage</h3>
+            <p>Syracuse averages over 120 inches of snow annually. Road salt accelerates oxidation and seeps into micro-cracks, expanding as it freezes. Sealcoating creates a barrier that keeps moisture out.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-num">02</div>
+            <h3>UV Fading & Oxidation</h3>
+            <p>Summer sun bleaches and oxidizes asphalt binders, turning your driveway grey and brittle. A fresh sealcoat restores that dark, protected surface and slows UV breakdown.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-num">03</div>
+            <h3>Cost of Waiting</h3>
+            <p>Sealing a driveway costs a fraction of repaving. Catching it before cracks spread into alligator damage means you extend the life of your asphalt by years — often decades.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-num">04</div>
+            <h3>Curb Appeal</h3>
+            <p>A freshly sealed driveway makes the whole property look maintained. Whether you're selling or just want a sharp home, it's one of the highest-return improvements you can make.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services-preview section-pad dark-section">
+      <div class="container">
+        <div class="section-label">What we do</div>
+        <h2 class="section-h2">Three services. One clean result.</h2>
+        <div class="svc-preview-grid">
+          <div class="svc-preview-card">
+            <div class="svc-icon">◼</div>
+            <h3>Driveway Sealcoating</h3>
+            <p>Professional-grade coal tar or asphalt emulsion sealer applied in even coats for a rich, durable finish.</p>
+            <a href="#" onclick="showPage('services')" class="card-link">Learn more →</a>
+          </div>
+          <div class="svc-preview-card featured-svc">
+            <div class="svc-icon">⚒</div>
+            <h3>Crack &amp; Damage Repair</h3>
+            <p>Cracks are filled and treated before sealing so you don't just cover problems — you address them first.</p>
+            <a href="#" onclick="showPage('services')" class="card-link">Learn more →</a>
+          </div>
+          <div class="svc-preview-card">
+            <div class="svc-icon">✦</div>
+            <h3>Edge &amp; Surface Prep</h3>
+            <p>Clean edges, debris removal, and thorough prep so the sealer bonds right and looks sharp when it's done.</p>
+            <a href="#" onclick="showPage('services')" class="card-link">Learn more →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="process-preview section-pad">
+      <div class="container two-col">
+        <div class="proc-copy">
+          <div class="section-label">How it works</div>
+          <h2 class="section-h2">Simple from start to finish.</h2>
+          <p>No surprises. No complicated jargon. We show up, prep the surface right, seal it properly, and leave your driveway looking sharp.</p>
+          <a href="#" onclick="showPage('process')" class="btn btn-primary" style="margin-top:1.5rem;display:inline-block;">See the Full Process</a>
+        </div>
+        <div class="proc-steps">
+          <div class="proc-step">
+            <span class="proc-num">1</span>
+            <div><strong>Free Walkthrough &amp; Quote</strong><p>We look at the driveway together and give you a clear price upfront.</p></div>
+          </div>
+          <div class="proc-step">
+            <span class="proc-num">2</span>
+            <div><strong>Prep &amp; Crack Attention</strong><p>Surface cleaned, edges trimmed, problem spots addressed.</p></div>
+          </div>
+          <div class="proc-step">
+            <span class="proc-num">3</span>
+            <div><strong>Seal &amp; Cure</strong><p>Professional sealer applied and left to cure for a lasting finish.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="coverage-preview section-pad dark-section">
+      <div class="container">
+        <div class="section-label">Where we work</div>
+        <h2 class="section-h2">Based in Syracuse. Built for Central New York.</h2>
+        <div class="coverage-towns">
+          <span>Syracuse</span><span>Liverpool</span><span>Camillus</span>
+          <span>North Syracuse</span><span>DeWitt</span><span>Baldwinsville</span>
+          <span>Fayetteville</span><span>Manlius</span><span>Clay</span>
+          <span>Cicero</span><span>Salina</span><span>Solvay</span>
+        </div>
+        <p class="coverage-note">Not sure if we cover your area? <a href="#" onclick="showPage('quote')">Send us a message</a> and we'll let you know.</p>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <div class="container">
+        <h2>Ready to protect your driveway?</h2>
+        <p>Get a free, no-pressure estimate. We'll take a look and give you a clear price — no obligation.</p>
+        <a href="#" onclick="showPage('quote')" class="btn btn-primary btn-lg">Request a Free Quote</a>
+      </div>
+    </section>
+
+  </div><!-- /home -->
+
+  <!-- ===== SERVICES PAGE ===== -->
+  <div class="page hidden" id="page-services">
+    <section class="page-hero">
+      <div class="container">
+        <div class="section-label">What we offer</div>
+        <h1>Services</h1>
+        <p>Straightforward driveway care from a local company that understands Central New York conditions.</p>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container">
+        <div class="service-detail-card">
+          <div class="sdc-num">01</div>
+          <div class="sdc-body">
+            <h2>Driveway Sealcoating</h2>
+            <p class="sdc-lead">The core of what we do — a fresh seal that restores, protects, and sharpens your driveway's appearance.</p>
+            <p>Sealcoating applies a protective layer over your existing asphalt surface. It blocks UV rays, repels water and road salt, and fills minor surface voids that would otherwise let moisture work its way in. In Central New York, where freeze-thaw cycles hammer asphalt every season, a quality sealcoat is the single most effective preventive maintenance you can do.</p>
+            <p>We use professional-grade sealer — not the thin, watered-down product from big-box stores. It's applied in even, controlled coats for a finish that looks clean and holds up.</p>
+            <div class="sdc-details">
+              <div class="sdc-detail-item"><span>✓</span> Restores dark, clean appearance</div>
+              <div class="sdc-detail-item"><span>✓</span> Protects against UV oxidation</div>
+              <div class="sdc-detail-item"><span>✓</span> Repels road salt and moisture</div>
+              <div class="sdc-detail-item"><span>✓</span> Extends driveway lifespan by years</div>
+              <div class="sdc-detail-item"><span>✓</span> 24–48 hour cure time</div>
+              <div class="sdc-detail-item"><span>✓</span> Residential driveways</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-detail-card">
+          <div class="sdc-num">02</div>
+          <div class="sdc-body">
+            <h2>Crack &amp; Damage Repair</h2>
+            <p class="sdc-lead">Covering cracks without addressing them first is just hiding a problem. We deal with them before we seal.</p>
+            <p>Asphalt cracks are normal over time — especially in CNY where freeze-thaw cycles force water into every small gap. But left untreated, those cracks grow. Water gets in, freezes, expands, and turns a hairline crack into a pothole. Before we seal any driveway, we inspect for cracks and treat problem areas with crack filler so the final result is both cleaner-looking and more structurally sound.</p>
+            <p>We don't pretend to be structural engineers — we're honest about what we can address. If a driveway is past the point where sealing makes sense, we'll tell you that too.</p>
+            <div class="sdc-details">
+              <div class="sdc-detail-item"><span>✓</span> Crack inspection before every job</div>
+              <div class="sdc-detail-item"><span>✓</span> Crack filler for moderate surface cracks</div>
+              <div class="sdc-detail-item"><span>✓</span> Honest assessment of driveway condition</div>
+              <div class="sdc-detail-item"><span>✓</span> Prevents crack growth under sealed surface</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-detail-card">
+          <div class="sdc-num">03</div>
+          <div class="sdc-body">
+            <h2>Surface Prep &amp; Edge Cleanup</h2>
+            <p class="sdc-lead">The work before the seal matters as much as the seal itself. We don't cut corners on prep.</p>
+            <p>A sealcoat is only as good as the surface it bonds to. That means clearing debris, removing loose material, trimming any grass or overgrowth at the edges, and making sure the driveway is dry and ready before a drop of sealer goes down. We take care of all of this as part of every job — it's not an add-on, it's just how the work should be done.</p>
+            <p>Clean edges are part of the visual result too. A sloppy edge ruins an otherwise good seal job. We use edge guides to keep lines sharp where the driveway meets lawn, pavers, or curbing.</p>
+            <div class="sdc-details">
+              <div class="sdc-detail-item"><span>✓</span> Debris and dirt removal</div>
+              <div class="sdc-detail-item"><span>✓</span> Grass and weed edge trimming</div>
+              <div class="sdc-detail-item"><span>✓</span> Edging guides for clean border lines</div>
+              <div class="sdc-detail-item"><span>✓</span> Surface dry-check before sealing</div>
+              <div class="sdc-detail-item"><span>✓</span> Included with every sealcoat job</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad dark-section">
+      <div class="container">
+        <h2 class="section-h2">What's typically included in a job</h2>
+        <div class="included-grid">
+          <div class="included-item"><span class="inc-check">✓</span><span>Free on-site estimate</span></div>
+          <div class="included-item"><span class="inc-check">✓</span><span>Full driveway inspection</span></div>
+          <div class="included-item"><span class="inc-check">✓</span><span>Surface prep and cleanup</span></div>
+          <div class="included-item"><span class="inc-check">✓</span><span>Crack treatment (as needed)</span></div>
+          <div class="included-item"><span class="inc-check">✓</span><span>Professional-grade sealer</span></div>
+          <div class="included-item"><span class="inc-check">✓</span><span>Clean, even application</span></div>
+          <div class="included-item"><span class="inc-check">✓</span><span>Sharp edge lines</span></div>
+          <div class="included-item"><span class="inc-check">✓</span><span>Cure time guidance</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container" style="text-align:center">
+        <h2 class="section-h2">Ready to get started?</h2>
+        <p style="max-width:520px;margin:0 auto 2rem;">We'll take a look at your driveway and give you a clear, honest price. No pressure, no obligation.</p>
+        <a href="#" onclick="showPage('quote')" class="btn btn-primary btn-lg">Request a Free Estimate</a>
+      </div>
+    </section>
+  </div><!-- /services -->
+
+  <!-- ===== PROCESS PAGE ===== -->
+  <div class="page hidden" id="page-process">
+    <section class="page-hero">
+      <div class="container">
+        <div class="section-label">No guesswork</div>
+        <h1>How It Works</h1>
+        <p>From first call to finished driveway — here's exactly what to expect when you work with Hals Sealing.</p>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container">
+        <div class="timeline-big">
+
+          <div class="tlb-step">
+            <div class="tlb-marker">
+              <span>1</span>
+            </div>
+            <div class="tlb-content">
+              <h2>You reach out</h2>
+              <p>Fill out our quote form, call, or send a message. Tell us where the driveway is and roughly what it looks like — size, any obvious cracks, how old it is if you know. That's enough to get started.</p>
+              <div class="tlb-note">You don't need to know everything. We'll figure it out together.</div>
+            </div>
+          </div>
+
+          <div class="tlb-step">
+            <div class="tlb-marker">
+              <span>2</span>
+            </div>
+            <div class="tlb-content">
+              <h2>Free on-site walkthrough</h2>
+              <p>We come out to your property — no charge — and walk the driveway with you. We'll check the surface condition, note any cracks or damage, measure the area, and talk through what we recommend and why. You'll get a clear price on the spot or shortly after.</p>
+              <div class="tlb-note">We explain everything in plain language. No upselling, no confusion.</div>
+            </div>
+          </div>
+
+          <div class="tlb-step">
+            <div class="tlb-marker">
+              <span>3</span>
+            </div>
+            <div class="tlb-content">
+              <h2>Scheduling</h2>
+              <p>Once you're happy with the quote, we lock in a day that works for you. We work around weather — sealcoating needs dry conditions and temps above 50°F to cure properly. We'll stay in touch and confirm before we show up.</p>
+              <div class="tlb-note">We give you a real window, not a 6-hour "sometime today" range.</div>
+            </div>
+          </div>
+
+          <div class="tlb-step">
+            <div class="tlb-marker">
+              <span>4</span>
+            </div>
+            <div class="tlb-content">
+              <h2>Day-of prep</h2>
+              <p>Before any sealer goes down, the driveway gets prepped properly. We blow out debris, pull any weeds from cracks, trim overhanging edge grass, and address cracks with filler where needed. This step is what separates a lasting job from one that looks good for a month.</p>
+              <div class="tlb-note">Good prep is unglamorous. It's also why the result lasts.</div>
+            </div>
+          </div>
+
+          <div class="tlb-step">
+            <div class="tlb-marker">
+              <span>5</span>
+            </div>
+            <div class="tlb-content">
+              <h2>Sealing</h2>
+              <p>Professional-grade sealer is applied in controlled, even coats across the full driveway. We work carefully around edges to keep lines clean. Depending on size, a typical residential driveway takes one to three hours to seal.</p>
+              <div class="tlb-note">We don't rush. A good seal job needs time and attention.</div>
+            </div>
+          </div>
+
+          <div class="tlb-step">
+            <div class="tlb-marker">
+              <span>6</span>
+            </div>
+            <div class="tlb-content">
+              <h2>Cure &amp; done</h2>
+              <p>After sealing, the driveway needs 24–48 hours to cure before you drive or walk on it (longer in cooler or humid conditions). We'll tell you exactly when it's safe. Once cured, your driveway is fully protected and ready to use — darker, cleaner, and sealed against the elements.</p>
+              <div class="tlb-note">We leave the property clean and give you aftercare tips before we go.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad dark-section">
+      <div class="container">
+        <h2 class="section-h2">What to know before your appointment</h2>
+        <div class="prep-tips">
+          <div class="prep-tip">
+            <div class="pt-icon">🚗</div>
+            <h3>Move vehicles off the driveway</h3>
+            <p>The full surface needs to be clear. Move cars out the night before if possible, or first thing morning-of.</p>
+          </div>
+          <div class="prep-tip">
+            <div class="pt-icon">🌧️</div>
+            <h3>Weather matters</h3>
+            <p>We won't seal in rain or when temperatures are below 50°F. If weather looks uncertain, we'll call to reschedule rather than do the job wrong.</p>
+          </div>
+          <div class="prep-tip">
+            <div class="pt-icon">⏳</div>
+            <h3>Plan for 24–48 hours off</h3>
+            <p>Keep people, pets, and vehicles off the sealed surface for at least 24 hours. 48 is better. We'll tell you what the conditions call for.</p>
+          </div>
+          <div class="prep-tip">
+            <div class="pt-icon">🏡</div>
+            <h3>New driveways need to wait</h3>
+            <p>Freshly paved asphalt should cure for 6–12 months before sealing. If your driveway is brand new, we'll help you plan for the right time.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container" style="text-align:center">
+        <h2 class="section-h2">Questions before you book?</h2>
+        <p style="max-width:520px;margin:0 auto 2rem;">Check out our FAQ or reach out directly — we're happy to talk through anything.</p>
+        <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+          <a href="#" onclick="showPage('faq')" class="btn btn-ghost">Read FAQ</a>
+          <a href="#" onclick="showPage('quote')" class="btn btn-primary">Get a Quote</a>
+        </div>
+      </div>
+    </section>
+  </div><!-- /process -->
+
+  <!-- ===== COVERAGE PAGE ===== -->
+  <div class="page hidden" id="page-coverage">
+    <section class="page-hero">
+      <div class="container">
+        <div class="section-label">Where we work</div>
+        <h1>Coverage Area</h1>
+        <p>Hals Sealing is based in and around Syracuse, NY. We serve residential customers across Central New York.</p>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container">
+        <div class="two-col coverage-layout">
+          <div>
+            <h2 class="section-h2">Serving Syracuse and the surrounding communities</h2>
+            <p>We work throughout Onondaga County and nearby areas. If you're in or around Syracuse, there's a good chance we cover your neighborhood. Below are the towns and communities we regularly serve.</p>
+            <p>Don't see your town? <a href="#" onclick="showPage('quote')" class="text-link">Send us a message</a> — if you're close enough we'll make it work.</p>
+
+            <div class="coverage-region">
+              <h3>Onondaga County</h3>
+              <div class="town-list">
+                <span>Syracuse</span><span>Liverpool</span><span>Camillus</span>
+                <span>North Syracuse</span><span>DeWitt</span><span>Baldwinsville</span>
+                <span>Fayetteville</span><span>Manlius</span><span>Clay</span>
+                <span>Cicero</span><span>Salina</span><span>Solvay</span>
+                <span>Geddes</span><span>Lyncourt</span><span>Minoa</span>
+                <span>East Syracuse</span>
+              </div>
+            </div>
+
+            <div class="coverage-region">
+              <h3>Nearby Areas</h3>
+              <div class="town-list">
+                <span>Oswego County (partial)</span>
+                <span>Madison County (partial)</span>
+                <span>Onondaga (town)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="map-placeholder">
+            <div class="map-inner">
+              <div class="map-pin">📍</div>
+              <strong>Syracuse, NY</strong>
+              <p>Central New York's driveway sealing specialists</p>
+              <div class="map-radius">~20–25 mile service radius</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad dark-section">
+      <div class="container">
+        <h2 class="section-h2">Why local matters</h2>
+        <div class="why-grid">
+          <div class="why-card">
+            <div class="why-num">CNY</div>
+            <h3>We know the winters</h3>
+            <p>Syracuse ranks among the snowiest cities in the country. We understand what freeze-thaw cycles do to asphalt here, and we seal accordingly — using materials and methods rated for our climate.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-num">↑</div>
+            <h3>No long travel fees</h3>
+            <p>Because we're based locally, we don't inflate pricing with long-distance travel costs. You get fair, local pricing for professional work.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-num">✓</div>
+            <h3>Familiar with local roads</h3>
+            <p>We know the difference between a driveway on a busy Camillus road vs. a quiet DeWitt cul-de-sac. That context shapes how we approach every job.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container" style="text-align:center">
+        <h2 class="section-h2">Not sure if we're in your area?</h2>
+        <p style="max-width:520px;margin:0 auto 2rem;">Just ask. Fill out the quote form with your address and we'll let you know right away.</p>
+        <a href="#" onclick="showPage('quote')" class="btn btn-primary btn-lg">Check Your Area</a>
+      </div>
+    </section>
+  </div><!-- /coverage -->
+
+  <!-- ===== FAQ PAGE ===== -->
+  <div class="page hidden" id="page-faq">
+    <section class="page-hero">
+      <div class="container">
+        <div class="section-label">Common questions</div>
+        <h1>FAQ</h1>
+        <p>Answers to the questions homeowners ask us most. Still have one? <a href="#" onclick="showPage('quote')" class="text-link-light">Send us a message.</a></p>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container faq-container">
+
+        <div class="faq-group">
+          <h2 class="faq-group-title">About Sealcoating</h2>
+
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              What is sealcoating, exactly? <span class="faq-arrow">↓</span>
+            </button>
+            <div class="faq-a">
+              <p>Sealcoating is applying a protective liquid coating over the surface of existing asphalt. It fills small surface voids, blocks UV rays, and creates a barrier against water, road salt, oil, and other things that break asphalt down over time. Think of it like sunscreen — and a raincoat — for your driveway.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              How long does a sealcoat last? <span class="faq-arrow">↓</span>
+            </button>
+            <div class="faq-a">
+              <p>In Central New York conditions, a quality sealcoat typically lasts 2–4 years before the surface needs to be resealed. Factors like traffic volume, tree coverage (which keeps moisture around longer), and how hard the winter was all affect how quickly it wears. We generally recommend resealing every 2–3 years for best results.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              Will sealing fix my cracks? <span class="faq-arrow">↓</span>
+            </button>
+            <div class="faq-a">
+              <p>Sealcoating alone will not fix structural cracks — it fills minor surface texture but is not a crack repair product. That's why we inspect and treat cracks before sealing. Crack filler is applied to moderate surface cracks first, which helps stabilize them and gives the finished seal a cleaner result. Larger or more severe damage (alligator cracking, potholes) may be beyond what sealing can address.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              Can you seal a brand-new driveway? <span class="faq-arrow">↓</span>
+            </button>
+            <div class="faq-a">
+              <p>Not right away. New asphalt needs time to cure and off-gas oils before sealing. The standard recommendation is to wait 6–12 months before applying a sealcoat. Sealing too soon can actually trap oils in the surface and cause problems. If your driveway was just paved, we'll help you figure out the right time to call us.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              Is sealcoating worth it in CNY specifically? <span class="faq-arrow">↓</span>
+            </button>
+            <div class="faq-a">
+              <p>Absolutely — arguably more here than in milder climates. Syracuse averages over 120 inches of snow annually, and the combination of plowing, road salt, freeze-thaw cycling, and extreme temperature swings is unusually hard on asphalt. Sealing is especially effective here as a preventive measure that keeps those elements from penetrating the surface.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-group">
+          <h2 class="faq-group-title">Scheduling & Process</h2>
+
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              What time of year do you work? <span class="faq-arrow">↓</span>
+            </button>
+            <div class="faq-a">
+              <p>We work from late spring through early fall — typically May through October, weather permitting. Sealcoating requires temperatures consistently above 50°F and no rain in the forecast for at least 24 hours after application. The ideal window in CNY is June through September, but we can often work into early October with the right conditions.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              What do I need to do before you arrive? <span class="faq-arrow">↓</span>
+            </button>
+            <div class="faq-a">
+              <p>Move all vehicles off the driveway before we arrive. That's the main thing. We take care of cleanup and prep ourselves. If you have sprinkler heads near the driveway edge, give us a heads-up. Other than that, just make sure we have clear access and you're good to go.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              How long does a typical job take? <span class="faq-arrow">↓</span>
+            </button>
+            <div class="faq-a">
+              <p>Most standard residential driveways take 1–3 hours from arrival to finish, including prep. Larger driveways, or those that need significant crack attention, may take longer. We'll give you a realistic time estimate when we quote the job.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              What happens if it rains? <span class="faq-arrow">↓</span>
+            </button>
+            <div class="faq-a">
+              <p>We reschedule. We monitor forecasts closely and won't apply sealer if rain is likely within 24 hours of application. If weather changes unexpectedly on the day of your appointment, we'll reach out to move to the next available slot. We'd rather do it right than rush it through bad conditions.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-group">
+          <h2 class="faq-group-title">Pricing & Payment</h2>
+
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              How much does driveway sealing cost? <span class="faq-arrow">↓</span>
+            </button>
+            <div class="faq-a">
+              <p>Pricing depends on the size of the driveway, its condition, and how much prep and crack work is involved. We give every customer a free, on-site estimate before any work begins — no commitment required. Every driveway is different, so we don't quote prices without seeing the surface first.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              Is the estimate really free? <span class="faq-arrow">↓</span>
+            </button>
+            <div class="faq-a">
+              <p>Yes, completely free and no-obligation. We'll come out, look at the driveway, and give you a clear price. If it doesn't work for you, no hard feelings. We'd rather give you a real number than throw a range at you over the phone.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              What payment methods do you accept? <span class="faq-arrow">↓</span>
+            </button>
+            <div class="faq-a">
+              <p>We accept cash, check, and common digital payment apps. We'll confirm payment options when we schedule your job. Payment is typically due upon completion.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section-pad dark-section">
+      <div class="container" style="text-align:center">
+        <h2 class="section-h2">Still have a question?</h2>
+        <p style="max-width:480px;margin:0 auto 2rem;">Fill out our contact form and we'll get back to you. We're happy to talk through anything before you book.</p>
+        <a href="#" onclick="showPage('quote')" class="btn btn-primary btn-lg">Contact Us</a>
+      </div>
+    </section>
+  </div><!-- /faq -->
+
+  <!-- ===== QUOTE PAGE ===== -->
+  <div class="page hidden" id="page-quote">
+    <section class="page-hero">
+      <div class="container">
+        <div class="section-label">It's free</div>
+        <h1>Get a Quote</h1>
+        <p>Fill out the form below and we'll follow up to schedule a free on-site estimate. No commitment, no pressure.</p>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container">
+        <div class="quote-layout">
+          <div class="quote-sidebar">
+            <h2>What to expect</h2>
+            <div class="expect-item">
+              <span class="expect-num">1</span>
+              <div>
+                <strong>We'll reach out</strong>
+                <p>Usually within 1 business day to confirm your info and schedule a walkthrough.</p>
+              </div>
+            </div>
+            <div class="expect-item">
+              <span class="expect-num">2</span>
+              <div>
+                <strong>Free on-site visit</strong>
+                <p>We come to your property, look at the driveway, and give you a real price — not a range.</p>
+              </div>
+            </div>
+            <div class="expect-item">
+              <span class="expect-num">3</span>
+              <div>
+                <strong>No obligation</strong>
+                <p>If the price doesn't work for you, that's completely fine. No pressure whatsoever.</p>
+              </div>
+            </div>
+
+            <div class="sidebar-contact">
+              <h3>Prefer to call or text?</h3>
+              <p>Reach out directly and we'll get back to you quickly.</p>
+              <a href="tel:+13155551234" class="contact-link">📞 (315) 555-1234</a>
+              <a href="sms:+13155551234" class="contact-link">💬 Text us</a>
+            </div>
+          </div>
+
+          <form class="quote-form" id="quoteForm" onsubmit="submitForm(event)">
+            <div class="form-row">
+              <label>
+                First Name <span class="req">*</span>
+                <input type="text" name="firstName" placeholder="John" required>
+              </label>
+              <label>
+                Last Name <span class="req">*</span>
+                <input type="text" name="lastName" placeholder="Smith" required>
+              </label>
+            </div>
+
+            <label>
+              Phone Number <span class="req">*</span>
+              <input type="tel" name="phone" placeholder="(315) 555-0000" required>
+            </label>
+
+            <label>
+              Email Address
+              <input type="email" name="email" placeholder="john@example.com">
+            </label>
+
+            <label>
+              Street Address / Town <span class="req">*</span>
+              <input type="text" name="address" placeholder="123 Main St, Camillus" required>
+            </label>
+
+            <label>
+              Approximate Driveway Size
+              <select name="size">
+                <option value="">— Select one —</option>
+                <option>Small (1–2 car widths, under 500 sq ft)</option>
+                <option>Medium (2 car widths, 500–1000 sq ft)</option>
+                <option>Large (over 1000 sq ft or wide/long drive)</option>
+                <option>Not sure</option>
+              </select>
+            </label>
+
+            <label>
+              Driveway Condition
+              <select name="condition">
+                <option value="">— Select one —</option>
+                <option>Good — minor fading, no real cracks</option>
+                <option>Fair — some cracks, worn surface</option>
+                <option>Poor — significant cracking or damage</option>
+                <option>Not sure</option>
+              </select>
+            </label>
+
+            <label>
+              Last Sealed (if known)
+              <select name="lastSealed">
+                <option value="">— Select one —</option>
+                <option>Never / Unknown</option>
+                <option>1–2 years ago</option>
+                <option>3–5 years ago</option>
+                <option>5+ years ago</option>
+              </select>
+            </label>
+
+            <label>
+              Anything else we should know?
+              <textarea name="notes" rows="4" placeholder="Gate code, parking info, specific areas of concern, preferred timing, etc."></textarea>
+            </label>
+
+            <button class="btn btn-primary btn-full" type="submit">Send Quote Request</button>
+            <p class="form-note" id="formNote" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </div><!-- /quote -->
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="./IMG_20250509_183837-Photoroom.png" alt="Hals Sealing">
+          <span>Hals Sealing</span>
+        </div>
+        <div class="footer-links">
+          <a href="#" onclick="showPage('home')">Home</a>
+          <a href="#" onclick="showPage('services')">Services</a>
+          <a href="#" onclick="showPage('process')">How It Works</a>
+          <a href="#" onclick="showPage('coverage')">Coverage</a>
+          <a href="#" onclick="showPage('faq')">FAQ</a>
+          <a href="#" onclick="showPage('quote')">Get a Quote</a>
+        </div>
+        <div class="footer-info">
+          <p>Syracuse, NY &amp; Central New York</p>
+          <p>Serving Onondaga County and surrounding areas</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Hals Sealing. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
